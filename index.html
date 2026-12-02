@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball - Personagens</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <h1>Dragon Ball</h1>
+        <p>Pesquise seu personagem favorito!</p>
+
+        <form id="formulario">
+
+            <label for="campo-nome">Nome do personagem:</label>
+
+            <div class="linha-busca">
+                <input
+                    type="text"
+                    id="campo-nome"
+                    placeholder="Ex: Goku, Vegeta..."
+                    required
+                >
+
+                <button type="submit">Buscar</button>
+            </div>
+
+        </form>
+
+        <p id="mensagem-status"></p>
+
+        <section id="resultado" class="resultado">
+
+            <h2 id="nome-personagem"></h2>
+
+            <img id="imagem-personagem" src="" alt="Imagem do personagem">
+
+            <p><strong>Gênero:</strong> <span id="genero"></span></p>
+
+            <p><strong>KI:</strong> <span id="ki"></span></p>
+
+            <p><strong>KI máximo:</strong> <span id="max-ki"></span></p>
+
+            <p><strong>Raça:</strong> <span id="raca"></span></p>
+
+            <p><strong>Afiliação:</strong> <span id="afiliacao"></span></p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
